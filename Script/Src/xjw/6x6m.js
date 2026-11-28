@@ -41,33 +41,16 @@ document.writeln("		");
 document.writeln("");
 
 
-
 document.writeln("");
 document.writeln("<tr>");
 document.writeln("			<td align=\'center\' height=42><b>");
-document.writeln("			<font style=\'font-size: 12pt\'>332期</font><font color=\'#0000FF\' style=\'font-size: 12pt\'>(猪20-鼠31-鸡34-猴35-牛30-蛇38)</font><font color=\'#FF0000\' style=\'font-size: 12pt\'>开？00</font></b></td>");
+document.writeln("			<font style=\'font-size: 12pt\'>333期</font><font color=\'#0000FF\' style=\'font-size: 12pt\'>(虎17-鸡22-蛇26-牛42-鼠31-狗33)</font><font color=\'#FF0000\' style=\'font-size: 12pt\'>开？00</font></b></td>");
 document.writeln("</tr>");
 document.writeln("");
 
 
 
 
-document.writeln("");
-document.writeln("<tr>");
-document.writeln("			<td align=\'center\' height=42><b>");
-document.writeln("			<font style=\'font-size: 12pt\'>329期</font><font color=\'#0000FF\' style=\'font-size: 12pt\'>(<span style='background-color: #FFFF00\'>猪</span>20-猴23-蛇26-兔28-龙27-马37)</font><font color=\'#FF0000\' style=\'font-size: 12pt\'>开猪44</font></b></td>");
-document.writeln("</tr>");
-document.writeln("");
-
-
-
-
-document.writeln("");
-document.writeln("<tr>");
-document.writeln("			<td align=\'center\' height=42><b>");
-document.writeln("			<font style=\'font-size: 12pt\'>328期</font><font color=\'#0000FF\' style=\'font-size: 12pt\'>(羊24-猴35-<span style='background-color: #FFFF00\'>牛</span>30-龙27-马13-鼠31)</font><font color=\'#FF0000\' style=\'font-size: 12pt\'>开牛06</font></b></td>");
-document.writeln("</tr>");
-document.writeln("");
 
 
 document.writeln("");

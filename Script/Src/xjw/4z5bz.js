@@ -55,11 +55,12 @@ document.writeln("	");
 
 
 
-document.writeln("	333期(单：更新中)(双：更新中)√<br>	");
+
+document.writeln("	333期(单：狗龙马猴)(双：羊牛蛇兔)√<br>	");
 
 
 
-document.writeln("	332期(单：鼠龙马猴)(双：羊猪蛇兔)√<br>	");
+document.writeln("	332期(单：鼠龙<span style='background-color: #FFFF00\'>马</span>猴)(双：羊猪蛇兔)√<br>	");
 
 
 
@@ -91,6 +92,9 @@ document.writeln("	<span style=\"font-size: 14pt\"><b>");
 
 
 
+
+
+document.writeln("	333期(家：牛猪羊狗)(野：鼠虎猴龙)√<br>		");
 
 document.writeln("	332期(家：羊鸡牛猪)(野：鼠虎兔龙)√<br>		");
 
