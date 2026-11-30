@@ -30,87 +30,11 @@ document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspaci
 document.writeln("	<tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'>334期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#6600CC\'>【一江春水二回头，龙马奋起闯天下】<br></font></font>");
-document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'>猴猪牛龙</font></tr>");
+document.writeln("		<span><font size=\'4\'>335期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("		</font><font color=\'#6600CC\'>【光彩照人阳龙翔，天文得仕贵流霞】<br></font></font>");
+document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'>兔羊猴鸡</font></tr>");
 document.writeln("");
 document.writeln("");
-
-
-document.writeln("	<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span><font size=\'4\'>331期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开马13</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#6600CC\'>【巾帼四方斗鼠贼，鸡猪齐心擒火马】<br></font></font>");
-document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'>蛇<span style='background-color: #FFFF00\'>马</span>鸡猪</font></tr>");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-
-document.writeln("	<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span><font size=\'4\'>328期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开牛06</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#6600CC\'>【龙在天边往向西，风调雨顺一整年】<br></font></font>");
-document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'><span style='background-color: #FFFF00\'>牛</span>兔龙马</font></tr>");
-document.writeln("");
-document.writeln("");
-
-document.writeln("	<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span><font size=\'4\'>327期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开狗45</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#6600CC\'>【单打独斗狗拿耗，家门不幸五变迁】<br></font></font>");
-document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'>羊鸡<span style='background-color: #FFFF00\'>狗</span>猪</font></tr>");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("	<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span><font size=\'4\'>324期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开鼠43</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#6600CC\'>【合眼逢君一夜欢，前门长揖后门关】<br></font></font>");
-document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'><span style='background-color: #FFFF00\'>鼠</span>牛虎兔</font></tr>");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("	<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span><font size=\'4\'>323期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开猴47</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#6600CC\'>【金猴在天闹龙蛇，洋洋洒洒一二威】<br></font></font>");
-document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'>牛兔龙马<span style='background-color: #FFFF00\'>猴</span>猪</font></tr>");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("	<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span><font size=\'4\'>321期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开虎41</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#6600CC\'>【六龙西幸万人欢，朝五湖兮夕三山】<br></font></font>");
-document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'>鼠<span style='background-color: #FFFF00\'>虎</span>兔羊猴鸡猪</font></tr>");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("	<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span><font size=\'4\'>320期:<font color=\'#008000\'>【四肖中特诗】</font><font color=\'#FF0000\'>开猪20</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#6600CC\'>【头顶蓝天脚踏地，一路风尘出乾坤】<br></font></font>");
-document.writeln("		<font color=\'#0000FF\' size=\'4\'>解：</font></span><font size=\'4\' color=\'#0000FF\'>兔马猴<span style='background-color: #FFFF00\'>猪</span>牛龙</font></tr>");
-document.writeln("");
-document.writeln("");
-
 
 
 
