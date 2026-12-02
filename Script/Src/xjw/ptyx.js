@@ -23,7 +23,16 @@ document.writeln("	   		");
 document.writeln("	");
 document.writeln("			    <tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<span><font size=\'4\'>336期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<span><font size=\'4\'>337期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<font color=\'#FF00FF\'>【狗咬吕洞宾—不识好人心】</td>");
+document.writeln("		</tr>");
+document.writeln("		");
+
+
+document.writeln("	");
+document.writeln("			    <tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<span><font size=\'4\'>336期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>46</span><br>");
 document.writeln("		<font color=\'#FF00FF\'>【蚊子叮鸡蛋—无缝可钻】</td>");
 document.writeln("		</tr>");
 document.writeln("		");

@@ -32,6 +32,7 @@ document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspaci
 
 
 
+
 document.writeln("");
 document.writeln("");
 document.writeln("						<tr>");
@@ -39,15 +40,16 @@ document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("		<p align=\'left\'>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'><strong>336期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
+document.writeln("		<span><font size=\'4\'><strong>337期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
 document.writeln("		</strong>");
-document.writeln("		</font><font color=\'#FF00FF\'><strong>山中习静观朝槿，恼乱横波指暮天</strong></font><strong><br>");
+document.writeln("		</font><font color=\'#FF00FF\'><strong>四渡赤水飞天际，五岳山川一众揽</strong></font><strong><br>");
 document.writeln("		</strong><strong><font color=\'#6600CC\'>");
-document.writeln("		解:山解山肖，鼠虎兔。天解天肖，马猴猪。<br>");
-document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>鼠虎兔马猴猪</span></strong></font></td></tr>");
+document.writeln("		解:水解水肖，鼠猪。天解天肖，牛兔龙马。<br>");
+document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>鼠猪牛兔龙马</span></strong></font></td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
+
 
 
 document.writeln("");
