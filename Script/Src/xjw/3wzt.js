@@ -42,56 +42,18 @@ document.writeln("");
 document.writeln("");
 document.writeln("");
 
-document.writeln("	<!----开始---->    ");
-document.writeln("<tr>");
-document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
-document.writeln("<p align=\"center\"><font size=\"4\">");
-document.writeln("337期六尾</font><font color=\"#FF0000\" size=\"5\">（0-1-6-7-8-5）</font><font size=\"4\"><br>");
-document.writeln("337期三尾</font><font color=\"#FF0000\" size=\"5\">（0-1-6）</font>");
-document.writeln("</td>");
-document.writeln("</tr>			");
-document.writeln("<!----结束----> ");
-document.writeln("");
-
-
-
 
 document.writeln("	<!----开始---->    ");
 document.writeln("<tr>");
 document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
 document.writeln("<p align=\"center\"><font size=\"4\">");
-document.writeln("333期六尾</font><font color=\"#FF0000\" size=\"5\">（6-9-7-1-2-<span style='background-color: #FFFF00\'>3</span>）</font><font size=\"4\"><br>");
-document.writeln("333期三尾</font><font color=\"#FF0000\" size=\"5\">（6-9-7）</font>");
+document.writeln("338期六尾</font><font color=\"#FF0000\" size=\"5\">（3-2-9-0-7-5）</font><font size=\"4\"><br>");
+document.writeln("338期三尾</font><font color=\"#FF0000\" size=\"5\">（3-2-9）</font>");
 document.writeln("</td>");
 document.writeln("</tr>			");
 document.writeln("<!----结束----> ");
 document.writeln("");
 
-
-document.writeln("	<!----开始---->    ");
-document.writeln("<tr>");
-document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
-document.writeln("<p align=\"center\"><font size=\"4\">");
-document.writeln("332期六尾</font><font color=\"#FF0000\" size=\"5\">（0-6-<span style='background-color: #FFFF00\'>3</span>-9-8-5）</font><font size=\"4\"><br>");
-document.writeln("332期三尾</font><font color=\"#FF0000\" size=\"5\">（0-6-<span style='background-color: #FFFF00\'>3</span>）</font>");
-document.writeln("</td>");
-document.writeln("</tr>			");
-document.writeln("<!----结束----> ");
-document.writeln("");
-
-
-
-
-document.writeln("	<!----开始---->    ");
-document.writeln("<tr>");
-document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
-document.writeln("<p align=\"center\"><font size=\"4\">");
-document.writeln("331期六尾</font><font color=\"#FF0000\" size=\"5\">（6-0-8-1-2-<span style='background-color: #FFFF00\'>3</span>）</font><font size=\"4\"><br>");
-document.writeln("331期三尾</font><font color=\"#FF0000\" size=\"5\">（6-0-8）</font>");
-document.writeln("</td>");
-document.writeln("</tr>			");
-document.writeln("<!----结束----> ");
-document.writeln("");
 
 
 document.writeln("");
