@@ -46,12 +46,23 @@ document.writeln("");
 document.writeln("");
 
 
+document.writeln("");
+document.writeln("												<tr>");
+document.writeln("		<td class=\'center f11 black l150\'>");
+document.writeln("			<p align=\'center\'>");
+document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>339期:<font color=\'#FF00FF\'>【欲钱买临危不惧的生肖】</font><font color=\'#0000FF\'>开？00中</font></td></tr>");
+document.writeln("");
+document.writeln("");
+document.writeln("");
+
+
+
 
 document.writeln("");
 document.writeln("												<tr>");
 document.writeln("		<td class=\'center f11 black l150\'>");
 document.writeln("			<p align=\'center\'>");
-document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>338期:<font color=\'#FF00FF\'>【欲钱买光明磊落的生肖】</font><font color=\'#0000FF\'>开？00中</font></td></tr>");
+document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>338期:<font color=\'#FF00FF\'>【欲钱买光明磊落的生肖】</font><font color=\'#0000FF\'>开牛42中</font></td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
@@ -76,40 +87,6 @@ document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>336
 document.writeln("");
 document.writeln("");
 document.writeln("");
-
-
-
-document.writeln("");
-document.writeln("												<tr>");
-document.writeln("		<td class=\'center f11 black l150\'>");
-document.writeln("			<p align=\'center\'>");
-document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>335期:<font color=\'#FF00FF\'>【欲钱买力挽狂澜的生肖】</font><font color=\'#0000FF\'>开鸡22中</font></td></tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("");
-document.writeln("												<tr>");
-document.writeln("		<td class=\'center f11 black l150\'>");
-document.writeln("			<p align=\'center\'>");
-document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>334期:<font color=\'#FF00FF\'>【欲钱买急中生智的生肖】</font><font color=\'#0000FF\'>开羊24中</font></td></tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-document.writeln("");
-document.writeln("												<tr>");
-document.writeln("		<td class=\'center f11 black l150\'>");
-document.writeln("			<p align=\'center\'>");
-document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>333期:<font color=\'#FF00FF\'>【欲钱买仰不愧天的生肖】</font><font color=\'#0000FF\'>开鼠43中</font></td></tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
 
 
  
