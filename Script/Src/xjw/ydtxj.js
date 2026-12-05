@@ -31,7 +31,6 @@ document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspaci
 
 
 
-
 document.writeln("");
 document.writeln("");
 document.writeln("						<tr>");
@@ -39,15 +38,16 @@ document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("		<p align=\'left\'>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'><strong>339期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
+document.writeln("		<span><font size=\'4\'><strong>340期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
 document.writeln("		</strong>");
-document.writeln("		</font><font color=\'#FF00FF\'><strong>翻云覆雨两重天，对岸马奔蛇狂舞</strong></font><strong><br>");
+document.writeln("		</font><font color=\'#FF00FF\'><strong>御沟容与冰初合，林峦有路春回绿</strong></font><strong><br>");
 document.writeln("		</strong><strong><font color=\'#6600CC\'>");
-document.writeln("		解:云解云肖，猴鸡狗。雨解雨肖，猪牛鼠。<br>");
-document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>猴鸡狗猪牛鼠</span></strong></font></td></tr>");
+document.writeln("		解:春解春肖，龙虎兔。绿解绿肖，牛龙羊狗。<br>");
+document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>龙虎兔牛羊狗</span></strong></font></td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
+
 
 
 document.writeln("");

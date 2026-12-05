@@ -56,8 +56,7 @@ document.writeln("	");
 
 
 
-
-document.writeln("	339期(单：龙猴马狗)(双：羊猪牛兔)√<br>	");
+document.writeln("	340期(单：鼠龙狗猴)(双：羊鸡蛇兔)√<br>	");
 
 document.writeln("	337期(单：狗龙马猴)(双：羊牛<span style='background-color: #FFFF00\'>蛇</span>兔)√<br>	");
 
@@ -101,10 +100,7 @@ document.writeln("	<span style=\"font-size: 14pt\"><b>");
 
 
 
-
-document.writeln("	339期(家：牛马羊鸡)(野：鼠虎兔龙)√<br>		");
-
-document.writeln("	338期(家：羊鸡狗猪)(野：鼠虎猴蛇)√<br>		");
+document.writeln("	340期(家：羊鸡牛猪)(野：鼠虎蛇龙)√<br>		");
 
 document.writeln("	");
 document.writeln("");
