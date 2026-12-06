@@ -6,11 +6,10 @@ document.writeln("");
 document.writeln("");
 
 
-
 document.writeln("		<!--开始-->");
 document.writeln("<table style=border-collapse:collapse border=1 width=100% bgcolor=#ffffff><tbody><tr>");
 document.writeln("	<td width=100% height=40><p align=center><font face=\'楷体\'><b><font size=\'4\'>");
-document.writeln("	340期<font color=\'#0000FF\'>【羊蛇鼠狗鸡兔】</font><font color=\'#FF00FF\'>开？00准</font></font></b></font></table>");
+document.writeln("	343期<font color=\'#0000FF\'>【更新中】</font><font color=\'#FF00FF\'>开T00准</font></font></b></font></table>");
 document.writeln("		<!--结束-->");
 document.writeln("");
 
@@ -19,18 +18,16 @@ document.writeln("");
 document.writeln("		<!--开始-->");
 document.writeln("<table style=border-collapse:collapse border=1 width=100% bgcolor=#ffffff><tbody><tr>");
 document.writeln("	<td width=100% height=40><p align=center><font face=\'楷体\'><b><font size=\'4\'>");
-document.writeln("	337期<font color=\'#0000FF\'>【羊<span style='background-color: #FFFF00\'>蛇</span>鼠龙猪兔】</font><font color=\'#FF00FF\'>开蛇02准</font></font></b></font></table>");
+document.writeln("	342期<font color=\'#0000FF\'>【更新中】</font><font color=\'#FF00FF\'>开T00准</font></font></b></font></table>");
 document.writeln("		<!--结束-->");
 document.writeln("");
+
 
 
 document.writeln("		<!--开始-->");
 document.writeln("<table style=border-collapse:collapse border=1 width=100% bgcolor=#ffffff><tbody><tr>");
 document.writeln("	<td width=100% height=40><p align=center><font face=\'楷体\'><b><font size=\'4\'>");
-document.writeln("	336期<font color=\'#0000FF\'>【龙鸡猴<span style='background-color: #FFFF00\'>蛇</span>马羊】</font><font color=\'#FF00FF\'>开蛇02准</font></font></b></font></table>");
+document.writeln("	341期<font color=\'#0000FF\'>【鸡龙鼠狗牛羊】</font><font color=\'#FF00FF\'>开？00准</font></font></b></font></table>");
 document.writeln("		<!--结束-->");
 document.writeln("");
-
-
-
 

@@ -24,11 +24,10 @@ document.writeln("	   		");
 document.writeln("	");
 document.writeln("			    <tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<span><font size=\'4\'>340期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
-document.writeln("		<font color=\'#FF00FF\'>【猴儿的脸—说变就变】</td>");
+document.writeln("		<span><font size=\'4\'>341期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<font color=\'#FF00FF\'>【放了血的猪 — 趴下了】</td>");
 document.writeln("		</tr>");
 document.writeln("		");
-
 
 
 document.writeln("	");
