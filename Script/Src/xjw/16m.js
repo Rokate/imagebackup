@@ -43,17 +43,17 @@ document.writeln("");
 document.writeln("");
 
 
+
 document.writeln("	<!----开始---->    ");
 document.writeln("<tr>");
 document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
 document.writeln("<p align=\"center\"><font size=\"4\">");
-document.writeln("343期红色记忆【独家16码】开？00准<br>");
+document.writeln("344期红色记忆【独家16码】开？00准<br>");
 document.writeln("</font><font color=\"#FF0000\" size=\"5\">");
-document.writeln("（19.18.14.47.06.40.22.46）<br>");
-document.writeln("（45.31.35.26.09.30.17.10）</font></td>");
+document.writeln("（29.33.05.36.32.04.30.25）<br>");
+document.writeln("（18.37.31.03.15.48.34.20）</font></td>");
 document.writeln("</tr>			");
 document.writeln("<!----结束----> ");
-
 
 
 
