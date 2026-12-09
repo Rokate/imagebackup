@@ -125,22 +125,7 @@ document.writeln("	");
 document.writeln("	");
 
 
-document.writeln("  <!--开始-->  ");
-document.writeln("    	<tr>");
-document.writeln("      <td height=38 >");
-document.writeln("		<p align=\'left\'>");
-document.writeln("");
-document.writeln("		<font face=\'微软雅黑\'>");
-document.writeln("		<b>");
-document.writeln("");
-document.writeln("		<font color=\"#0000FF\">339期【玄机特码诗】猜透必中开（蛇14）</font><br>");
-document.writeln("①解特九肖：虎牛猴马蛇鸡狗羊猪<br>");
-document.writeln("②解特五肖：虎牛猴马蛇<br>");
-document.writeln("③解特18码：17.29.06.18.23.47.25.37.02.14.22.34.33.45.24.36.20.32</b></font></p></td>");
-document.writeln("    </tr>     ");
-document.writeln("     <!--结束-->");
-document.writeln("	");
-document.writeln("	");
+
 
 
 
