@@ -43,14 +43,28 @@ document.writeln("");
 document.writeln("");
 
 
+
 document.writeln("	<!----开始---->    ");
 document.writeln("<tr>");
 document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
 document.writeln("<p align=\"center\"><font size=\"4\">");
-document.writeln("345期红色记忆【独家16码】开？00准<br>");
+document.writeln("346期红色记忆【独家16码】开？00准<br>");
+document.writeln("</font><font color=\"#FF0000\" size=\"5\">");
+document.writeln("（02.06.24.15.09.12.35.29）<br>");
+document.writeln("（05.25.04.42.22.48.01.36）</font></td>");
+document.writeln("</tr>			");
+document.writeln("<!----结束----> ");
+
+
+
+document.writeln("	<!----开始---->    ");
+document.writeln("<tr>");
+document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
+document.writeln("<p align=\"center\"><font size=\"4\">");
+document.writeln("345期红色记忆【独家16码】开鸡46准<br>");
 document.writeln("</font><font color=\"#FF0000\" size=\"5\">");
 document.writeln("（26.33.29.45.07.49.30.17）<br>");
-document.writeln("（09.23.46.11.38.01.24.05）</font></td>");
+document.writeln("（09.23.<span style='background-color: #FFFF00\'>46</span>.11.38.01.24.05）</font></td>");
 document.writeln("</tr>			");
 document.writeln("<!----结束----> ");
 
