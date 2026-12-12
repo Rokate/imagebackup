@@ -12,12 +12,26 @@ document.writeln("			");
 
 
 
+
 document.writeln("<tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("				<p>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'>346期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("		<span><font size=\'4\'>347期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("		</font><font color=\'#FF00FF\'>今期龙羊输尽光，一头四尾全不买。</td>");
+document.writeln("		</tr>");
+document.writeln("		");
+document.writeln("");
+
+
+
+document.writeln("<tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("	");
+document.writeln("				<p>");
+document.writeln("	");
+document.writeln("		<span><font size=\'4\'>346期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开牛18</font><font color=\'#008000\'><br>");
 document.writeln("		</font><font color=\'#FF00FF\'>今期马羊输尽光，四头三尾全不买。</td>");
 document.writeln("		</tr>");
 document.writeln("		");

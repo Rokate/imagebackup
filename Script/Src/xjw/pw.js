@@ -18,13 +18,12 @@ document.writeln("			<tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("		<b>");
 document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>346期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>三言两语</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		<span>347期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>四分五裂</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
 document.writeln("		</tr>	");
 document.writeln("		");
 document.writeln("		");
 document.writeln("");
 document.writeln("");
-
 
 
 
