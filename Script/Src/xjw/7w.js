@@ -30,7 +30,21 @@ document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>")
 document.writeln("		<p>");
 document.writeln("		<b>");
 document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>347期:<font color=\'#008000\'>无错七尾</font>【2098513】</span><font color=\'#FF0000\'>开？00</font></font></b></td></tr>");
+document.writeln("		<span>348期:<font color=\'#008000\'>无错七尾</font>【7392156】</span><font color=\'#FF0000\'>开？00</font></font></b></td></tr>");
+document.writeln("		");
+document.writeln("");
+document.writeln("");
+document.writeln("");
+
+
+
+
+document.writeln("	");
+document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<p>");
+document.writeln("		<b>");
+document.writeln("		<font size=\'4\'>");
+document.writeln("		<span>347期:<font color=\'#008000\'>无错七尾</font>【<span style='background-color: #FFFF00\'>2</span>098513】</span><font color=\'#FF0000\'>开蛇02</font></font></b></td></tr>");
 document.writeln("		");
 document.writeln("");
 document.writeln("");
