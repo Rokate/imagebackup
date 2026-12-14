@@ -56,9 +56,29 @@ document.writeln("<!--开始-->");
 document.writeln("");
 document.writeln("	");
 document.writeln("	<table style=border-collapse:collapse border=0 width=100% cellpadding=0><tbody><tr><td style=\'border:1px dotted olive\'><p style=line-height:200% align=center><span style=font-family:Verdana><strong>");
-document.writeln("		<font color=\'#FF5050\'>348期:特围36码---开:？00准</font><span style=color:maroon><br></span>");
+document.writeln("		<font color=\'#FF5050\'>349期:特围36码---开:？00准</font><span style=color:maroon><br></span>");
+document.writeln("		<span style=color:#d50000>31.30.33.48.35.10.41.01.17.39.14.23</span><br>");
+document.writeln("		<span style=color:olive>42.47.03.11.22.46.45.25.16.36.18.07</span><br>");
+document.writeln("		<span style=color:#669>13.40.09.34.20.19.32.04.08.15.24.12</span></strong></span></table>");
+document.writeln("");
+document.writeln("		<table style=border-collapse:collapse border=0 width=100%><tbody><tr><td height=40><p style=text-align:center><strong>");
+document.writeln("			<img src=/img/569.gif width=20 height=19><font color=\'#000080\' size=\'4\'><span style=font-family:楷体;>澳门玄机网</span></font><span style=font-family:楷体;><font size=\'6\' color=\'#FF00FF\'>862</font><font size=\'6\' color=\'#008000\'>81</font></span><span style=font-family:楷体;font-size:17pt;><font color=\'#FF0000\'>.com</font></span></strong></tr></table>");
+document.writeln("	");
+document.writeln("<!--结束-->");
+document.writeln("");
+document.writeln("");
+
+
+
+
+
+document.writeln("<!--开始-->");
+document.writeln("");
+document.writeln("	");
+document.writeln("	<table style=border-collapse:collapse border=0 width=100% cellpadding=0><tbody><tr><td style=\'border:1px dotted olive\'><p style=line-height:200% align=center><span style=font-family:Verdana><strong>");
+document.writeln("		<font color=\'#FF5050\'>348期:特围36码---开:猴23准</font><span style=color:maroon><br></span>");
 document.writeln("		<span style=color:#d50000>08.48.49.17.12.15.20.24.29.41.14.37</span><br>");
-document.writeln("		<span style=color:olive>35.26.10.02.28.13.44.22.34.03.09.23</span><br>");
+document.writeln("		<span style=color:olive>35.26.10.02.28.13.44.22.34.03.09.<span style='background-color: #FFFF00\'>23</span></span><br>");
 document.writeln("		<span style=color:#669>.43.04.07.46.27.33.21.01.16.31.19.36</span></strong></span></table>");
 document.writeln("");
 document.writeln("		<table style=border-collapse:collapse border=0 width=100%><tbody><tr><td height=40><p style=text-align:center><strong>");

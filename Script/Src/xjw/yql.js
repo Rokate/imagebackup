@@ -46,11 +46,22 @@ document.writeln("");
 document.writeln("");
 
 
+
 document.writeln("");
 document.writeln("												<tr>");
 document.writeln("		<td class=\'center f11 black l150\'>");
 document.writeln("			<p align=\'center\'>");
-document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>348期:<font color=\'#FF00FF\'>【欲钱买公正无私的生肖】</font><font color=\'#0000FF\'>开？00中</font></td></tr>");
+document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>349期:<font color=\'#FF00FF\'>【欲钱买爱憎分明的生肖】</font><font color=\'#0000FF\'>开？00中</font></td></tr>");
+document.writeln("");
+document.writeln("");
+document.writeln("");
+
+
+document.writeln("");
+document.writeln("												<tr>");
+document.writeln("		<td class=\'center f11 black l150\'>");
+document.writeln("			<p align=\'center\'>");
+document.writeln("			<span style=\'vertical-align: middle\'><font size=\'4\'>348期:<font color=\'#FF00FF\'>【欲钱买公正无私的生肖】</font><font color=\'#0000FF\'>开猴23中</font></td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
