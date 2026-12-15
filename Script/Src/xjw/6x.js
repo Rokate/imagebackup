@@ -10,7 +10,16 @@ document.writeln("");
 document.writeln("		<!--开始-->");
 document.writeln("<table style=border-collapse:collapse border=1 width=100% bgcolor=#ffffff><tbody><tr>");
 document.writeln("	<td width=100% height=40><p align=center><font face=\'楷体\'><b><font size=\'4\'>");
-document.writeln("	349期<font color=\'#0000FF\'>【虎鸡羊蛇龙猴】</font><font color=\'#FF00FF\'>开？00准</font></font></b></font></table>");
+document.writeln("	350期<font color=\'#0000FF\'>【鸡虎蛇龙猪鼠】</font><font color=\'#FF00FF\'>开？00准</font></font></b></font></table>");
+document.writeln("		<!--结束-->");
+document.writeln("");
+
+
+
+document.writeln("		<!--开始-->");
+document.writeln("<table style=border-collapse:collapse border=1 width=100% bgcolor=#ffffff><tbody><tr>");
+document.writeln("	<td width=100% height=40><p align=center><font face=\'楷体\'><b><font size=\'4\'>");
+document.writeln("	349期<font color=\'#0000FF\'>【虎鸡<span style='background-color: #FFFF00\'>羊</span>蛇龙猴】</font><font color=\'#FF00FF\'>开羊48准</font></font></b></font></table>");
 document.writeln("		<!--结束-->");
 document.writeln("");
 
