@@ -89,3 +89,5 @@ document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>339æ
 document.writeln("	");
 document.writeln("	");
 
+document.writeln("	</table>");
+document.writeln("</div>	");
