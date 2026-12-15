@@ -9037,5 +9037,74 @@
                 "wuXing": "火"
             }
         ]
+    },
+    {
+        "period": 132,
+        "lotteryTime": "2026年12月15日",
+        "numberList": [
+            {
+                "color": 1,
+                "count": "null",
+                "daXiao": "大",
+                "danShuang": "双",
+                "number": "46",
+                "shengXiao": "鸡",
+                "wuXing": "木"
+            },
+            {
+                "color": 1,
+                "count": "null",
+                "daXiao": "大",
+                "danShuang": "单",
+                "number": "45",
+                "shengXiao": "狗",
+                "wuXing": "水"
+            },
+            {
+                "color": 1,
+                "count": "null",
+                "daXiao": "小",
+                "danShuang": "双",
+                "number": "12",
+                "shengXiao": "羊",
+                "wuXing": "金"
+            },
+            {
+                "color": 2,
+                "count": "null",
+                "daXiao": "大",
+                "danShuang": "双",
+                "number": "26",
+                "shengXiao": "蛇",
+                "wuXing": "金"
+            },
+            {
+                "color": 3,
+                "count": "null",
+                "daXiao": "小",
+                "danShuang": "单",
+                "number": "05",
+                "shengXiao": "虎",
+                "wuXing": "金"
+            },
+            {
+                "color": 1,
+                "count": "null",
+                "daXiao": "小",
+                "danShuang": "单",
+                "number": "23",
+                "shengXiao": "猴",
+                "wuXing": "水"
+            },
+            {
+                "color": 1,
+                "count": "null",
+                "daXiao": "小",
+                "danShuang": "单",
+                "number": "13",
+                "shengXiao": "马",
+                "wuXing": "金"
+            }
+        ]
     }
 ]
