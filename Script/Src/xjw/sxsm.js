@@ -17,8 +17,6 @@ document.writeln("");
 document.writeln("");
 
 
-
-
 document.writeln("");
 document.writeln("	");
 document.writeln("");
@@ -27,37 +25,9 @@ document.writeln("		<td class=\'center f11 black l150\'>");
 document.writeln("	");
 document.writeln("		<p align=\'center\'>");
 document.writeln("	");
-document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>350期:<font color=\'#FF00FF\'>《鼠龙兔》</font><font color=\'#008000\'>（19 15 28）</font><font color=\'#0000FF\'>开？00中</font></font></span></td></tr>");
+document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>353期:<font color=\'#FF00FF\'>《更新中》</font><font color=\'#008000\'>（00 00 00）</font><font color=\'#0000FF\'>开0000中</font></font></span></td></tr>");
 document.writeln("	");
 document.writeln("	");
-
-
-
-document.writeln("");
-document.writeln("	");
-document.writeln("");
-document.writeln("				<tr>");
-document.writeln("		<td class=\'center f11 black l150\'>");
-document.writeln("	");
-document.writeln("		<p align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>347期:<font color=\'#FF00FF\'>《狗<span style='background-color: #FFFF00\'>蛇</span>猴》</font><font color=\'#008000\'>（09 38 11）</font><font color=\'#0000FF\'>开蛇02中</font></font></span></td></tr>");
-document.writeln("	");
-document.writeln("	");
-
-
-document.writeln("");
-document.writeln("	");
-document.writeln("");
-document.writeln("				<tr>");
-document.writeln("		<td class=\'center f11 black l150\'>");
-document.writeln("	");
-document.writeln("		<p align=\'center\'>");
-document.writeln("	");
-document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>345期:<font color=\'#FF00FF\'>《龙牛<span style='background-color: #FFFF00\'>鸡</span>》</font><font color=\'#008000\'>（39 30 <span style='background-color: #FFFF00\'>46</span>）</font><font color=\'#0000FF\'>开鸡46中</font></font></span></td></tr>");
-document.writeln("	");
-document.writeln("	");
-
 
 
 
@@ -70,9 +40,11 @@ document.writeln("		<td class=\'center f11 black l150\'>");
 document.writeln("	");
 document.writeln("		<p align=\'center\'>");
 document.writeln("	");
-document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>342期:<font color=\'#FF00FF\'>《<span style='background-color: #FFFF00\'>羊</span>牛蛇》</font><font color=\'#008000\'>（<span style='background-color: #FFFF00\'>12</span> 18 38）</font><font color=\'#0000FF\'>开羊12中</font></font></span></td></tr>");
+document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>352期:<font color=\'#FF00FF\'>《更新中》</font><font color=\'#008000\'>（00 00 00）</font><font color=\'#0000FF\'>开0000中</font></font></span></td></tr>");
 document.writeln("	");
 document.writeln("	");
+
+
 
 
 document.writeln("");
@@ -83,9 +55,14 @@ document.writeln("		<td class=\'center f11 black l150\'>");
 document.writeln("	");
 document.writeln("		<p align=\'center\'>");
 document.writeln("	");
-document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>339期:<font color=\'#FF00FF\'>《羊牛<span style='background-color: #FFFF00\'>蛇</span>》</font><font color=\'#008000\'>（36 18 <span style='background-color: #FFFF00\'>14</span>）</font><font color=\'#0000FF\'>开蛇14中</font></font></span></td></tr>");
+document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>351期:<font color=\'#FF00FF\'>《猪猴鸡》</font><font color=\'#008000\'>（08 47 34）</font><font color=\'#0000FF\'>开？00中</font></font></span></td></tr>");
 document.writeln("	");
 document.writeln("	");
+
+
+
+
+
 
 
 document.writeln("</table>");
