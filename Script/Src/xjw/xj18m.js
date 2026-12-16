@@ -111,24 +111,6 @@ document.writeln("");
 document.writeln("		<font face=\'微软雅黑\'>");
 document.writeln("		<b>");
 document.writeln("");
-document.writeln("		<font color=\"#0000FF\">346期【玄机特码诗】猜透必中开（牛18）</font><br>");
-document.writeln("①解特九肖：兔马鼠鸡猴<span style='background-color: #FFFF00\'>牛</span>虎龙蛇<br>");
-document.writeln("②解特五肖：兔马鼠鸡猴<br>");
-document.writeln("③解特18码：16.28.25.37.19.31.22.34.35.47.<span style='background-color: #FFFF00\'>18</span>.30.05.17.27.39.02.14</b></font></p></td>");
-document.writeln("    </tr>     ");
-document.writeln("     <!--结束-->");
-document.writeln("	");
-document.writeln("	");
-
-
-document.writeln("  <!--开始-->  ");
-document.writeln("    	<tr>");
-document.writeln("      <td height=38 >");
-document.writeln("		<p align=\'left\'>");
-document.writeln("");
-document.writeln("		<font face=\'微软雅黑\'>");
-document.writeln("		<b>");
-document.writeln("");
 document.writeln("		<font color=\"#0000FF\">345期【玄机特码诗】猜透必中开（鸡46）</font><br>");
 document.writeln("①解特九肖：兔狗龙猴鼠羊<span style='background-color: #FFFF00\'>鸡</span>猪虎<br>");
 document.writeln("②解特五肖：兔狗龙猴鼠<br>");
