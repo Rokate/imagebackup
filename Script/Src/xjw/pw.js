@@ -18,7 +18,23 @@ document.writeln("			<tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("		<b>");
 document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>351期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>七情六欲</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		<span>352期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>三心二意</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		</tr>	");
+document.writeln("		");
+document.writeln("		");
+document.writeln("");
+document.writeln("");
+
+
+
+document.writeln("");
+document.writeln("");
+document.writeln("		");
+document.writeln("			<tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<b>");
+document.writeln("		<font size=\'4\'>");
+document.writeln("		<span>351期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>七情六欲</font>】</span><font color=\'#FF0000\'>开06</font></font></b></td>");
 document.writeln("		</tr>	");
 document.writeln("		");
 document.writeln("		");

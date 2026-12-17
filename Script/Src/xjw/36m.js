@@ -57,10 +57,10 @@ document.writeln("<!--开始-->");
 document.writeln("");
 document.writeln("	");
 document.writeln("	<table style=border-collapse:collapse border=0 width=100% cellpadding=0><tbody><tr><td style=\'border:1px dotted olive\'><p style=line-height:200% align=center><span style=font-family:Verdana><strong>");
-document.writeln("		<font color=\'#FF5050\'>351期:特围36码---开:？00准</font><span style=color:maroon><br></span>");
-document.writeln("		<span style=color:#d50000>40.07.47.25.39.15.31.10.28.22.49.32</span><br>");
-document.writeln("		<span style=color:olive>26.11.38.12.24.36.21.20.17.23.01.03</span><br>");
-document.writeln("		<span style=color:#669>33.35.41.27.02.05.08.30.04.45.48.14</span></strong></span></table>");
+document.writeln("		<font color=\'#FF5050\'>352期:特围36码---开:？00准</font><span style=color:maroon><br></span>");
+document.writeln("		<span style=color:#d50000>18.37.29.45.08.26.31.15.10.27.06.02</span><br>");
+document.writeln("		<span style=color:olive>23.22.32.16.46.40.43.11.24.25.21</span><br>");
+document.writeln("		<span style=color:#669>03.20.12.39.04.48.30.19.07.34.49.14.33</span></strong></span></table>");
 document.writeln("");
 document.writeln("		<table style=border-collapse:collapse border=0 width=100%><tbody><tr><td height=40><p style=text-align:center><strong>");
 document.writeln("			<img src=/img/569.gif width=20 height=19><font color=\'#000080\' size=\'4\'><span style=font-family:楷体;>澳门玄机网</span></font><span style=font-family:楷体;><font size=\'6\' color=\'#FF00FF\'>862</font><font size=\'6\' color=\'#008000\'>81</font></span><span style=font-family:楷体;font-size:17pt;><font color=\'#FF0000\'>.com</font></span></strong></tr></table>");
@@ -68,7 +68,6 @@ document.writeln("	");
 document.writeln("<!--结束-->");
 document.writeln("");
 document.writeln("");
-
 
 
 

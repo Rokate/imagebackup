@@ -27,10 +27,11 @@ document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspaci
 
 document.writeln("<tr><td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("<p align=\'left\'>");
-document.writeln("<span><font size=\'4\'>351期:<font color=\'#008000\'>【精解管家婆一句赢大钱】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
-document.writeln("</font><font color=\'#6600CC\'>精解九肖：鼠猪鸡龙猴羊狗蛇马<br></font></font>");
-document.writeln("<font color=\'#FF0000\' size=\'4\'>精解18码：</font><font color=\'#0000FF\' size=\'4\'>19.31.20.32.22.34.27.39.35.47.12.24.21.33.26.38.25.37<br></font>");
+document.writeln("<span><font size=\'4\'>352期:<font color=\'#008000\'>【精解管家婆一句赢大钱】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("</font><font color=\'#6600CC\'>精解九肖：兔马鼠鸡猴牛虎龙蛇<br></font></font>");
+document.writeln("<font color=\'#FF0000\' size=\'4\'>精解18码：</font><font color=\'#0000FF\' size=\'4\'>16.28.25.37.19.31.22.34.35.47.18.30.05.17.27.39.02.14<br></font>");
 document.writeln("</td></tr>");
+
 
 
 document.writeln("<tr><td class=\'center f11 black l150\' align=\'center\'>");
