@@ -900,7 +900,7 @@ document.writeln("<td style=box-sizing:border-box bgcolor=#ffffff height=40><p s
 document.writeln("<b>");
 document.writeln("<font face=\'微软雅黑\'>");
 document.writeln("<span style=\'box-sizing:border-box; font-size:14pt\'><font color=\'#008000\'>【</font><font color=\'#000000\'>狗主21.33</font><font color=\'#008000\'>】【</font><font color=\'#000000\'>兔主16.40</font><font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
-document.writeln("</font><font color=\'#008000\'>【</font><font color=\'#000000\'>牛主06.183</font><font color=\'#008000\'>】【</font><font color=\'#000000'>猴主23.47</font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
+document.writeln("</font><font color=\'#008000\'>【</font><font color=\'#000000\'>牛主06.18</font><font color=\'#008000\'>】【</font><font color=\'#000000'>猴主23.47</font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
 document.writeln("</font><font color=\'#0000FF\'>第352期开奖结果:</font><span style=\'background-color: #FFFF00\'><font color=\'#FF00FF\'>？00准</font></span></span></font><span style=box-sizing:border-box;font-size:14pt>");
 
 document.writeln("</tr>");
@@ -5031,6 +5031,14 @@ document.writeln("");
 
 document.writeln("<tr>");
 document.writeln("<td style=box-sizing:border-box bgcolor=#ffffff height=40><p style=box-sizing:border-box;padding:0;margin:0 align=center>");
+document.writeln("<font face=\'微软雅黑\' style=\'font-size: 14p=\'#0000FF\'>352-354期</font><font face=\'微软雅黑\'><b><span style=\'box-sizing:border-box; font-size:14pt\'><font 0color=\'#0000FF\'>《三期必中》中</font><font color=\'#FF00FF\'>？00</font><font color=\'#0000FF\'>期</font><font color=\'#000000\'><br></font><font color=\'#008000\'></font><font color=\'#FF0000\'>");
+document.writeln("【猴牛龙马】<br>");
+document.writeln("【23.30.03.25】</font></span></b>");
+document.writeln("</tr>");
+
+
+document.writeln("<tr>");
+document.writeln("<td style=box-sizing:border-box bgcolor=#ffffff height=40><p style=box-sizing:border-box;padding:0;margin:0 align=center>");
 document.writeln("<font face=\'微软雅黑\' style=\'font-size: 14p=\'#0000FF\'>351-353期</font><font face=\'微软雅黑\'><b><span style=\'box-sizing:border-box; font-size:14pt\'><font 0color=\'#0000FF\'>《三期必中》中</font><font color=\'#FF00FF\'>牛42</font><font color=\'#0000FF\'>期</font><font color=\'#000000\'><br></font><font color=\'#008000\'></font><font color=\'#FF0000\'>");
 document.writeln("【蛇马羊虎】<br>");
 document.writeln("【26.49.12.29】</font></span></b>");
@@ -6908,7 +6916,7 @@ document.writeln("</tr>");
 
 document.writeln("<tr>");
 document.writeln("<td align=\'center\' height=37 style=\'border-style: solid; border-width: 1px\'>");
-document.writeln("<b><font size=\'4\'><font color=\'#008000\'>351期：必开</font><font color=\'#FF0000\'>【墨砚纸】</font><font color=\'#008000\'>开：</font><font color=\'#0000FF\'>牛42准</font></font></b></td>");
+document.writeln("<b><font size=\'4\'><font color=\'#008000\'>351期：必开</font><font color=\'#FF0000\'>【<span style='background-color: #FFFF00\'>墨</span>砚纸】</font><font color=\'#008000\'>开：</font><font color=\'#0000FF\'>牛42准</font></font></b></td>");
 document.writeln("</tr>");
 
 
@@ -11958,7 +11966,7 @@ document.writeln("<tr>");
 document.writeln("<td style=\'color:#000;font-family:微软雅黑;font-weight:700;border:1px solid #000\' align=center width=100% height=50>");
 document.writeln("<p style=line-height:200%>");
 document.writeln("<font size=\'4\' color=\'#0000FF\'>352期:﹝</span></font><span style=font-family:微软雅黑><font size=\'4\' color=\'#008000\'>单双四肖</font><font size=\'4\'><font color=\'#0000FF\'>﹞开:</font><font color=\'#FF0000\'>？00</font></font></span><font color=\'#0000FF\'><font size=\'4\'><span style=font-family:微软雅黑>准</span></font><span style=font-size:13pt;font-family:微软雅黑><br>");
-document.writeln("</span></font><font size=\'4\'><span style=font-family:微软雅黑>&#9658; 双﹝蛇鸡羊兔﹞&#9668;</span></font><span style=font-size:13pt;font-family:微软雅黑><br>");
+document.writeln("</span></font><font size=\'4\'><span style=font-family:微软雅黑>&#9658; 单﹝马鼠猴狗﹞&#9668;</span></font><span style=font-size:13pt;font-family:微软雅黑><br>");
 document.writeln("</span><font size=\'4\'><span style=font-family:微软雅黑>&#9658; 双﹝鸡羊兔蛇﹞&#9668;</span></font></p>");
 document.writeln("<!--结束-->");
 
@@ -13763,6 +13771,8 @@ document.writeln("<!--网址结束--");
 
 
 
+
+document.writeln("<!--网址结束-->");
 document.writeln("<tr>");
 document.writeln("<td style=box-sizing:border-box bgcolor=#ffffff height=40>");
 document.writeln("<p style=box-sizing:border-box;padding:0;margin:0 align=left>");
@@ -13771,6 +13781,7 @@ document.writeln("352期火车头:</font><font color=\'#FF0000\'>火烧虎。诗
 document.writeln("<font color=\'#0000FF\'>解：本期特开？00。</font></b><font color=\'#0000FF\'></strong>");
 document.writeln("</font></font>");
 document.writeln("</tr>");
+document.writeln("<!--网址结束-->");
 
 
 
@@ -15520,11 +15531,14 @@ document.writeln("");
 
 
 
-document.writeln("<!--开始--");
+
+
+
+document.writeln("<!--开始-->");
 document.writeln("<tr>");
 document.writeln("<td style=box-sizing:border-box bgcolor=#ffffff height=40 bordercolor=\'#C0C0C0\'>");
 document.writeln("<p style=box-sizing:border-box;padding:0;margin:0 align=left>");
-document.writeln("<font face=\'微软雅黑\' color=\'#008000\'>000期澳门奇人一字玄机：</font><font size=\'5\' color=\'#FF0000\'>【唧】</font></span><span style=\'box-sizing:border-box; font-size:14pt\'><font color=\'#FF0000\'><br></font>");
+document.writeln("<font face=\'微软雅黑\' color=\'#008000\'>352期澳门奇人一字玄机：</font><font size=\'5\' color=\'#FF0000\'>【唧】</font></span><span style=\'box-sizing:border-box; font-size:14pt\'><font color=\'#FF0000\'><br></font>");
 document.writeln("</span>");
 document.writeln("");
 document.writeln("<span style=\'box-sizing:border-box; \'>");
