@@ -30,7 +30,20 @@ document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>")
 document.writeln("		<p>");
 document.writeln("		<b>");
 document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>352期:<font color=\'#008000\'>无错七尾</font>【2610453】</span><font color=\'#FF0000\'>开？00</font></font></b></td></tr>");
+document.writeln("		<span>353期:<font color=\'#008000\'>无错七尾</font>【3067852】</span><font color=\'#FF0000\'>开？00</font></font></b></td></tr>");
+document.writeln("		");
+document.writeln("");
+document.writeln("");
+document.writeln("");
+
+
+
+document.writeln("	");
+document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<p>");
+document.writeln("		<b>");
+document.writeln("		<font size=\'4\'>");
+document.writeln("		<span>352期:<font color=\'#008000\'>无错七尾</font>【2<span style='background-color: #FFFF00\'>6</span>10453】</span><font color=\'#FF0000\'>开兔16</font></font></b></td></tr>");
 document.writeln("		");
 document.writeln("");
 document.writeln("");
@@ -64,162 +77,6 @@ document.writeln("		");
 document.writeln("");
 document.writeln("");
 document.writeln("");
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>346期:<font color=\'#008000\'>无错七尾</font>【0<span style='background-color: #FFFF00\'>8</span>16734】</span><font color=\'#FF0000\'>开牛18</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>344期:<font color=\'#008000\'>无错七尾</font>【65490<span style='background-color: #FFFF00\'>3</span>1】</span><font color=\'#FF0000\'>开马13</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>342期:<font color=\'#008000\'>无错七尾</font>【16803<span style='background-color: #FFFF00\'>2</span>5】</span><font color=\'#FF0000\'>开羊12</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>341期:<font color=\'#008000\'>无错七尾</font>【0<span style='background-color: #FFFF00\'>4</span>32861】</span><font color=\'#FF0000\'>开兔04</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>340期:<font color=\'#008000\'>无错七尾</font>【45021<span style='background-color: #FFFF00\'>7</span>9】</span><font color=\'#FF0000\'>开龙27</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>339期:<font color=\'#008000\'>无错七尾</font>【024<span style='background-color: #FFFF00\'>4</span>6851】</span><font color=\'#FF0000\'>开蛇14</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>337期:<font color=\'#008000\'>无错七尾</font>【<span style='background-color: #FFFF00\'>2</span>695731】</span><font color=\'#FF0000\'>开蛇02</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>336期:<font color=\'#008000\'>无错七尾</font>【386<span style='background-color: #FFFF00\'>2</span>095】</span><font color=\'#FF0000\'>开蛇02</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>335期:<font color=\'#008000\'>无错七尾</font>【<span style='background-color: #FFFF00\'>2</span>348619】</span><font color=\'#FF0000\'>开鸡22</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>333期:<font color=\'#008000\'>无错七尾</font>【19<span style='background-color: #FFFF00\'>3</span>4076】</span><font color=\'#FF0000\'>开鼠43</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>332期:<font color=\'#008000\'>无错七尾</font>【7<span style='background-color: #FFFF00\'>3</span>91825】</span><font color=\'#FF0000\'>开马13</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("	");
-document.writeln("							<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<p>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>331期:<font color=\'#008000\'>无错七尾</font>【861207<span style='background-color: #FFFF00\'>3</span>】</span><font color=\'#FF0000\'>开马13</font></font></b></td></tr>");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
 
 
  

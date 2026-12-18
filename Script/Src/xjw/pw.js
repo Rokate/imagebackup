@@ -11,6 +11,7 @@ document.writeln("");
 document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspacing=\'0\' bordercolorlight=\'#FFFFFF\' bordercolordark=\'#FFFFFF\' bgcolor=\'#FFFFFF\'>");
 
 
+
 document.writeln("");
 document.writeln("");
 document.writeln("		");
@@ -18,7 +19,21 @@ document.writeln("			<tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("		<b>");
 document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>352期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>三心二意</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		<span>353期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>三天两头</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		</tr>	");
+document.writeln("		");
+document.writeln("		");
+document.writeln("");
+document.writeln("");
+
+document.writeln("");
+document.writeln("");
+document.writeln("		");
+document.writeln("			<tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<b>");
+document.writeln("		<font size=\'4\'>");
+document.writeln("		<span>352期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>三心二意</font>】</span><font color=\'#FF0000\'>开02</font></font></b></td>");
 document.writeln("		</tr>	");
 document.writeln("		");
 document.writeln("		");
@@ -73,162 +88,6 @@ document.writeln("		");
 document.writeln("		");
 document.writeln("");
 document.writeln("");
-
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>347期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>四分五裂</font>】</span><font color=\'#FF0000\'>开15</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-
-
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>344期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>五脏六腑</font>】</span><font color=\'#FF0000\'>开36</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>342期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>两面三刀</font>】</span><font color=\'#FF0000\'>开12</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>339期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>八面威风</font>】</span><font color=\'#FF0000\'>开38</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>337期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>六亲不认</font>】</span><font color=\'#FF0000\'>开26</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>336期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>三思而行</font>】</span><font color=\'#FF0000\'>开33</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>335期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>六神无主</font>】</span><font color=\'#FF0000\'>开46</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>334期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>五谷丰收</font>】</span><font color=\'#FF0000\'>开45</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-
-
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>333期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>五花八门</font>】</span><font color=\'#FF0000\'>开15</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
-document.writeln("");
-document.writeln("");
-document.writeln("		");
-document.writeln("			<tr>");
-document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<b>");
-document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>332期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>一石二鸟</font>】</span><font color=\'#FF0000\'>开42</font></font></b></td>");
-document.writeln("		</tr>	");
-document.writeln("		");
-document.writeln("		");
-document.writeln("");
-document.writeln("");
-
 
 
 

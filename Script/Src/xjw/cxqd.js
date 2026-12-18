@@ -41,11 +41,25 @@ document.writeln("");
 
 
 
+
 document.writeln("		<tr style=\'box-sizing: border-box;\'>");
 document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
 document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
 document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			352期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'>春夏秋</font>』<font color=\'#0000FF\'>开？00准</font></font></td>");
+document.writeln("			353期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'>春冬秋</font>』<font color=\'#0000FF\'>开？00准</font></font></td>");
+document.writeln("		</tr>");
+document.writeln("");
+document.writeln("");
+document.writeln("");
+
+
+
+
+document.writeln("		<tr style=\'box-sizing: border-box;\'>");
+document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
+document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
+document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
+document.writeln("			352期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'><span style='background-color: #FFFF00\'>春</span>夏秋</font>』<font color=\'#0000FF\'>开兔16准</font></font></td>");
 document.writeln("		</tr>");
 document.writeln("");
 document.writeln("");
@@ -76,175 +90,6 @@ document.writeln("		</tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			347期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'><span style='background-color: #FFFF00\'>夏</span>秋春</font>』<font color=\'#0000FF\'>开蛇02准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			346期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'>夏秋<span style='background-color: #FFFF00\'>冬</span></font>』<font color=\'#0000FF\'>开牛18准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			345期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'><span style='background-color: #FFFF00\'>秋</span>冬春</font>』<font color=\'#0000FF\'>开鸡46准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			344期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'><span style='background-color: #FFFF00\'>夏</span>冬春</font>』<font color=\'#0000FF\'>开马13准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			343期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'>春<span style='background-color: #FFFF00\'>夏</span>秋</font>』<font color=\'#0000FF\'>开马01准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			342期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'><span style='background-color: #FFFF00\'>夏</span>冬春</font>』<font color=\'#0000FF\'>开羊12准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			341期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'>秋冬<span style='background-color: #FFFF00\'>春</span></font>』<font color=\'#0000FF\'>开兔04准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			339期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'><span style='background-color: #FFFF00\'>夏</span>冬秋</font>』<font color=\'#0000FF\'>开蛇14准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			337期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'>秋<span style='background-color: #FFFF00\'>夏</span>春</font>』<font color=\'#0000FF\'>开蛇02准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			335期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'><span style='background-color: #FFFF00\'>秋</span>夏冬</font>』<font color=\'#0000FF\'>开鸡22准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			333期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'>春<span style='background-color: #FFFF00\'>冬</span>夏</font>』<font color=\'#0000FF\'>开鼠43准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
-
-
-
-
-document.writeln("		<tr style=\'box-sizing: border-box;\'>");
-document.writeln("			<td height=\'40\' style=\'box-sizing: border-box;\'>");
-document.writeln("			<p align=\'center\' style=\'box-sizing: border-box; padding: 0px; margin: 0px;\'>");
-document.writeln("			<font size=\'4\' style=\'margin: 0px; padding: 0px;\'>");
-document.writeln("			332期<font color=\'#008000\'>春夏秋冬</font>『<font color=\'#FF0000\'>春冬<span style='background-color: #FFFF00\'>夏</span></font>』<font color=\'#0000FF\'>开马13准</font></font></td>");
-document.writeln("		</tr>");
-document.writeln("");
-document.writeln("");
-document.writeln("");
-
 
 
 
