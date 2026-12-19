@@ -396,7 +396,8 @@ document.writeln("<table id=\'table52\' border=\'1\' width=\'100%\' height=\'46\
 document.writeln("");
 document.writeln("		<tr>");
 document.writeln("			<td height=\'40\'>");
-document.writeln("		");ocument.writeln("			<p align=\'center\'><b><font color=\'#008000\' ize=\'5\'>【龙鸡蛇兔+37.29.31.45】</font></b></td>");
+document.writeln("		");
+document.writeln("			<p align=\'center\'><b><font color=\'#008000\' ize=\'5\'>【龙鸡蛇兔+37.29.31.45】</font></b></td>");
 document.writeln("		</tr>");
 document.writeln("</tr></table>");
 document.writeln("<!---每期结束--->");
