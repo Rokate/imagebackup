@@ -19,7 +19,22 @@ document.writeln("			<tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("		<b>");
 document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>353期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>三天两头</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		<span>354期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>数一数二</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		</tr>	");
+document.writeln("		");
+document.writeln("		");
+document.writeln("");
+document.writeln("");
+
+
+document.writeln("");
+document.writeln("");
+document.writeln("		");
+document.writeln("			<tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<b>");
+document.writeln("		<font size=\'4\'>");
+document.writeln("		<span>353期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>三天两头</font>】</span><font color=\'#FF0000\'>开42</font></font></b></td>");
 document.writeln("		</tr>	");
 document.writeln("		");
 document.writeln("		");
