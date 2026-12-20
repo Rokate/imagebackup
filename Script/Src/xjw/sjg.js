@@ -17,7 +17,20 @@ document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("				<p>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'>354期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("		<span><font size=\'4\'>355期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("		</font><font color=\'#FF00FF\'>今期兔蛇输尽光，四头六尾全不买。</td>");
+document.writeln("		</tr>");
+document.writeln("		");
+document.writeln("");
+
+
+
+document.writeln("<tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("	");
+document.writeln("				<p>");
+document.writeln("	");
+document.writeln("		<span><font size=\'4\'>354期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开羊24</font><font color=\'#008000\'><br>");
 document.writeln("		</font><font color=\'#FF00FF\'>今期猪猴输尽光，零头三尾全不买。</td>");
 document.writeln("		</tr>");
 document.writeln("		");

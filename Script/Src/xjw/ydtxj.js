@@ -29,7 +29,6 @@ document.writeln("");
 document.writeln("");
 document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspacing=\'0\' bordercolorlight=\'#FFFFFF\' bordercolordark=\'#FFFFFF\' bgcolor=\'#FFFFFF\'>");
 
-
 document.writeln("");
 document.writeln("");
 document.writeln("						<tr>");
@@ -37,15 +36,16 @@ document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("		<p align=\'left\'>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'><strong>354期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
+document.writeln("		<span><font size=\'4\'><strong>355期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
 document.writeln("		</strong>");
-document.writeln("		</font><font color=\'#FF00FF\'><strong>夏日炎炎草木盛，天变无常大雨淋</strong></font><strong><br>");
+document.writeln("		</font><font color=\'#FF00FF\'><strong>五湖之水天上来，家家户户受恩泽</strong></font><strong><br>");
 document.writeln("		</strong><strong><font color=\'#6600CC\'>");
-document.writeln("		解:日解日肖，兔龙蛇。天解天肖，马猴猪。<br>");
-document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>兔龙蛇马猴猪</span></strong></font></td></tr>");
+document.writeln("		解:天上天肖，兔龙猴。家户家肖，牛马羊。<br>");
+document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>兔龙猴牛马羊</span></strong></font></td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
+
 
 
 
