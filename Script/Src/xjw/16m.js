@@ -47,10 +47,10 @@ document.writeln("	<!----开始---->    ");
 document.writeln("<tr>");
 document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
 document.writeln("<p align=\"center\"><font size=\"4\">");
-document.writeln("355期红色记忆【独家16码】开？00准<br>");
+document.writeln("356期红色记忆【独家16码】开？00准<br>");
 document.writeln("</font><font color=\"#FF0000\" size=\"5\">");
-document.writeln("（43.19.49.37.22.28.07.20）<br>");
-document.writeln("（08.29.39.41.26.05.34.32）</font></td>");
+document.writeln("（22.42.18.10.38.34.04.41）<br>");
+document.writeln("（02.08.01.26.39.33.46.43）</font></td>");
 document.writeln("</tr>			");
 document.writeln("<!----结束----> ");
 
