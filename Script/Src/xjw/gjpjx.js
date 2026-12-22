@@ -80,14 +80,6 @@ document.writeln("</td></tr>");
 
 
 
-document.writeln("<tr><td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("<p align=\'left\'>");
-document.writeln("<span><font size=\'4\'>349期:<font color=\'#008000\'>【精解管家婆一句赢大钱】</font><font color=\'#FF0000\'>开羊48</font><font color=\'#008000\'><br>");
-document.writeln("</font><font color=\'#6600CC\'>精解九肖：马鸡猪龙兔虎狗<span style='background-color: #FFFF00\'>羊</span>猴<br></font></font>");
-document.writeln("<font color=\'#FF0000\' size=\'4\'>精解18码：</font><font color=\'#0000FF\' size=\'4\'>37.13.10.22.20.32.03.15.28.40.05.17.09.21.12.24.11.23<br></font>");
-document.writeln("</td></tr>");
-
-
 
 
 document.writeln("	</table>");
