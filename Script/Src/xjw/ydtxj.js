@@ -29,6 +29,7 @@ document.writeln("");
 document.writeln("");
 document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspacing=\'0\' bordercolorlight=\'#FFFFFF\' bordercolordark=\'#FFFFFF\' bgcolor=\'#FFFFFF\'>");
 
+
 document.writeln("");
 document.writeln("");
 document.writeln("						<tr>");
@@ -36,15 +37,16 @@ document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("		<p align=\'left\'>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'><strong>356期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
+document.writeln("		<span><font size=\'4\'><strong>357期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
 document.writeln("		</strong>");
-document.writeln("		</font><font color=\'#FF00FF\'><strong>李将军画也须烧，儿年十七未更事</strong></font><strong><br>");
+document.writeln("		</font><font color=\'#FF00FF\'><strong>龙虎双雄争天下，战火纷飞女上阵</strong></font><strong><br>");
 document.writeln("		</strong><strong><font color=\'#6600CC\'>");
-document.writeln("		解:画解画肖，羊猪猴。<br>");
-document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>羊猪猴</span></strong></font></td></tr>");
+document.writeln("		解:女解女肖，兔蛇羊鸡猪。<br>");
+document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>兔蛇羊鸡猪</span></strong></font></td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
+
 
 
 document.writeln("");

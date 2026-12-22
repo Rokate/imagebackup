@@ -10,6 +10,7 @@ document.writeln("");
 document.writeln("");
 document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspacing=\'0\' bordercolorlight=\'#FFFFFF\' bordercolordark=\'#FFFFFF\' bgcolor=\'#FFFFFF\'>");
 
+
 document.writeln("");
 document.writeln("");
 document.writeln("		");
@@ -17,7 +18,21 @@ document.writeln("			<tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("		<b>");
 document.writeln("		<font size=\'4\'>");
-document.writeln("		<span>356期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>一马平川</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		<span>357期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>五花八门</font>】</span><font color=\'#FF0000\'>开00</font></font></b></td>");
+document.writeln("		</tr>	");
+document.writeln("		");
+document.writeln("		");
+document.writeln("");
+document.writeln("");
+
+document.writeln("");
+document.writeln("");
+document.writeln("		");
+document.writeln("			<tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<b>");
+document.writeln("		<font size=\'4\'>");
+document.writeln("		<span>356期:<font color=\'#008000\'>四字平尾</font>【<font color=\'#0000FF\'>一马平川</font>】</span><font color=\'#FF0000\'>开37</font></font></b></td>");
 document.writeln("		</tr>	");
 document.writeln("		");
 document.writeln("		");
