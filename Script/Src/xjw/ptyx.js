@@ -23,7 +23,17 @@ document.writeln("	   		");
 document.writeln("	");
 document.writeln("			    <tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<span><font size=\'4\'>357期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<span><font size=\'4\'>358期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<font color=\'#FF00FF\'>【蛇吞黄鳝——比长短】</td>");
+document.writeln("		</tr>");
+document.writeln("		");
+
+
+
+document.writeln("	");
+document.writeln("			    <tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<span><font size=\'4\'>357期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>27</span><br>");
 document.writeln("		<font color=\'#FF00FF\'>【龙王爷搬家—厉害】</td>");
 document.writeln("		</tr>");
 document.writeln("		");
