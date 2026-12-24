@@ -700,15 +700,6 @@ document.writeln("		</tr>");
 
 
 
-document.writeln("					<tr>");
-document.writeln("			<td height=\'37\'>");
-document.writeln("");
-document.writeln("					<p align=\'center\'><b><font size=\'4\' color=\'#008000\'>358期：</font><font color=\'#FF00FF\' size=\'4\'>必中【大尾】</font><font color=\'#008000\' size=\'4\'>开猴11准</font></b></td>");
-document.writeln("		</tr>");
-
-
-
-
 
 
 document.writeln("					<tr>");
@@ -1059,7 +1050,7 @@ document.writeln("		</tr>");
 
 document.writeln("				<tr>");
 document.writeln("			<td height=\'46\'>");
-document.writeln("					<p align=\'center\'><font size=\'4\' color=\'#008000\'>357期：</font><font color=\'#FF00FF\' size=\'4\'>独平</font><font color=\'#FF00FF\' size=\'5\'>【蛇26】</font><font color=\'#0000FF\' size=\'4\'>开蛇02准</font></b></td>");
+document.writeln("					<p align=\'center\'><font size=\'4\' color=\'#008000\'>357期：</font><font color=\'#FF00FF\' size=\'4\'>独平</font><font color=\'#FF00FF\' size=\'5\'>【<span style='background-color: #FFFF00\'>蛇</span>26】</font><font color=\'#0000FF\' size=\'4\'>开蛇02准</font></b></td>");
 document.writeln("		</tr>");
 
 
@@ -1289,40 +1280,9 @@ document.writeln("<font face=\'微软雅黑\'>");
 document.writeln("<span style=\'box-sizing:border-box; font-size:14pt\'><font color=\'#008000\'>【</font><font color=\'#000000\'>鸡主10.22</font><font color=\'#008000\'>】【</font><font color=\'#000000\'>猪主32.44</font><font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
 document.writeln("</font><font color=\'#008000\'>【</font><font color=\'#000000\'>鼠主31.43</font><font color=\'#008000\'>】【</font><font color=\'#000000'>兔主04.16</font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
 document.writeln("</font><font color=\'#0000FF\'>第359期开奖结果:</font><span style=\'background-color: #FFFF00\'><font color=\'#FF00FF\'>？00准</font></span></span></font><span style=box-sizing:border-box;font-size:14pt>");
-
 document.writeln("</tr>");
 
 
-
-
-
-
-
-
-
-
-
-
-document.writeln("<tr>");
-document.writeln("<td style=box-sizing:border-box bgcolor=#ffffff height=40><p style=box-sizing:border-box;padding:0;margin:0 align=center>");
-document.writeln("<b>");
-document.writeln("<font face=\'微软雅黑\'>");
-document.writeln("<span style=\'box-sizing:border-box; font-size:14pt\'><font color=\'#008000\'>【</font><font color=\'#000000\'>猪主08.20</font><font color=\'#008000\'>】【</font><font color=\'#000000\'>牛主30.42</font><font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
-document.writeln("</font><font color=\'#008000\'>【</font><font color=\'#000000\'>龙主03.15</font><font color=\'#008000\'>】【</font><font color=\'#000000'<span style='background-color: #FFFF00\'>狗主</span>21.<span style='background-color: #FFFF00\'>45</span></font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
-document.writeln("</font><font color=\'#0000FF\'>第357期开奖结果:</font><span style=\'background-color: #FFFF00\'><font color=\'#FF00FF\'>狗45准</font></span></span></font><span style=box-sizing:border-box;font-size:14pt>");
-
-document.writeln("</tr>");
-
-
-document.writeln("<tr>");
-document.writeln("<td style=box-sizing:border-box bgcolor=#ffffff height=40><p style=box-sizing:border-box;padding:0;margin:0 align=center>");
-document.writeln("<b>");
-document.writeln("<font face=\'微软雅黑\'>");
-document.writeln("<span style=\'box-sizing:border-box; font-size:14pt\'><font color=\'#008000\'>【</font><font color=\'#000000\'>鸡主10.22</font><font color=\'#008000\'>】【</font><font color=\'#000000\'>马主13.25</font><font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
-document.writeln("</font><font color=\'#008000\'>【</font><font color=\'#000000\'><span style='background-color: #FFFF00\'>兔主</span>16.28</font><font color=\'#008000\'>】【</font><font color=\'#000000'鼠主19.31</font color=\'#008000\'>】</font><font color=\'#000000\'><br>");
-document.writeln("</font><font color=\'#0000FF\'>第356期开奖结果:</font><span style=\'background-color: #FFFF00\'><font color=\'#FF00FF\'>兔40准</font></span></span></font><span style=box-sizing:border-box;font-size:14pt>");
-
-document.writeln("</tr>");
 
 
 
