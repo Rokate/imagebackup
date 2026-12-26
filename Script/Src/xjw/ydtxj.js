@@ -29,7 +29,6 @@ document.writeln("");
 document.writeln("");
 document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspacing=\'0\' bordercolorlight=\'#FFFFFF\' bordercolordark=\'#FFFFFF\' bgcolor=\'#FFFFFF\'>");
 
-
 document.writeln("");
 document.writeln("");
 document.writeln("						<tr>");
@@ -37,15 +36,17 @@ document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("		<p align=\'left\'>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'><strong>359期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
+document.writeln("		<span><font size=\'4\'><strong>360期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
 document.writeln("		</strong>");
-document.writeln("		</font><font color=\'#FF00FF\'><strong>阳春二月举家迁，五马跟随南北走</strong></font><strong><br>");
+document.writeln("		</font><font color=\'#FF00FF\'><strong>蓝海墨天月光照，红园春华万朵花</strong></font><strong><br>");
 document.writeln("		</strong><strong><font color=\'#6600CC\'>");
-document.writeln("		解:阳春阳肖，牛虎兔。随南南肖，牛蛇鸡。<br>");
-document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>牛虎兔牛蛇鸡</span></strong></font></td></tr>");
+document.writeln("		解:天解天肖，马猴猪。春解春肖，龙虎兔。<br>");
+document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>马猴猪龙虎兔</span></strong></font></td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
+
+
 
 
 document.writeln("");
