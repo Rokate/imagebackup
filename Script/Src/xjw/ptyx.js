@@ -20,11 +20,20 @@ document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspaci
 document.writeln("	   		");
 
 
+document.writeln("	");
+document.writeln("			    <tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<span><font size=\'4\'>361期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<font color=\'#FF00FF\'>【虎口拔牙—胆子不小】</td>");
+document.writeln("		</tr>");
+document.writeln("		");
+
+
 
 document.writeln("	");
 document.writeln("			    <tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<span><font size=\'4\'>360期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<span><font size=\'4\'>360期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>17</span><br>");
 document.writeln("		<font color=\'#FF00FF\'>【老虎下山—来势汹汹】</td>");
 document.writeln("		</tr>");
 document.writeln("		");
