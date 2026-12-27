@@ -12,6 +12,18 @@ document.writeln("			");
 
 
 
+document.writeln("<tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("	");
+document.writeln("				<p>");
+document.writeln("	");
+document.writeln("		<span><font size=\'4\'>362期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("		</font><font color=\'#FF00FF\'>今期猪龙输尽光，零头三尾全不买。</td>");
+document.writeln("		</tr>");
+document.writeln("		");
+document.writeln("");
+
+
 
 
 document.writeln("<tr>");
@@ -19,8 +31,8 @@ document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("				<p>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'>361期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#FF00FF\'>今期羊猪输尽光，三头五尾全不买。</td>");
+document.writeln("		<span><font size=\'4\'>361期:<font color=\'#008000\'>【正版猜特输尽光】</font><font color=\'#FF0000\'>开牛30</font><font color=\'#008000\'><br>");
+document.writeln("		</font><font color=\'#FF00FF\'>今期羊猪输尽光，<span style='background-color: #FFFF00\'>三头</span>五尾全不买。</td>");
 document.writeln("		</tr>");
 document.writeln("		");
 document.writeln("");

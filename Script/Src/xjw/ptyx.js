@@ -23,7 +23,16 @@ document.writeln("	   		");
 document.writeln("	");
 document.writeln("			    <tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<span><font size=\'4\'>361期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<span><font size=\'4\'>362期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<font color=\'#FF00FF\'>【牛打架—死顶】</td>");
+document.writeln("		</tr>");
+document.writeln("		");
+
+
+document.writeln("	");
+document.writeln("			    <tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<span><font size=\'4\'>361期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>05</span><br>");
 document.writeln("		<font color=\'#FF00FF\'>【虎口拔牙—胆子不小】</td>");
 document.writeln("		</tr>");
 document.writeln("		");

@@ -8,7 +8,15 @@ document.writeln("");
 document.writeln("		<!--开始-->");
 document.writeln("<table style=border-collapse:collapse border=1 width=100% bgcolor=#ffffff><tbody><tr>");
 document.writeln("	<td width=100% height=40><p align=center><font face=\'楷体\'><b><font size=\'4\'>");
-document.writeln("	361期<font color=\'#0000FF\'>【鼠龙牛鸡猪兔】</font><font color=\'#FF00FF\'>开？00准</font></font></b></font></table>");
+document.writeln("	362期<font color=\'#0000FF\'>【猴鸡龙兔狗羊】</font><font color=\'#FF00FF\'>开？00准</font></font></b></font></table>");
+document.writeln("		<!--结束-->");
+document.writeln("");
+
+
+document.writeln("		<!--开始-->");
+document.writeln("<table style=border-collapse:collapse border=1 width=100% bgcolor=#ffffff><tbody><tr>");
+document.writeln("	<td width=100% height=40><p align=center><font face=\'楷体\'><b><font size=\'4\'>");
+document.writeln("	361期<font color=\'#0000FF\'>【鼠龙<span style='background-color: #FFFF00\'>牛</span>鸡猪兔】</font><font color=\'#FF00FF\'>开牛30准</font></font></b></font></table>");
 document.writeln("		<!--结束-->");
 document.writeln("");
 

@@ -18,6 +18,22 @@ document.writeln("");
 
 
 
+document.writeln("");
+document.writeln("	<tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("	");
+document.writeln("");
+document.writeln("			<p>");
+document.writeln("	");
+document.writeln("		<span><font size=\'4\'>362期:<font color=\'#008000\'>【正版波色输尽光】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("		</font><font color=\'#FF00FF\'>今期买蓝输尽光，单数羊牛有玄机</td></tr>");
+document.writeln("");
+document.writeln("");
+document.writeln("");
+
+
+
+
 
 document.writeln("");
 document.writeln("	<tr>");
@@ -26,8 +42,8 @@ document.writeln("	");
 document.writeln("");
 document.writeln("			<p>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'>361期:<font color=\'#008000\'>【正版波色输尽光】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
-document.writeln("		</font><font color=\'#FF00FF\'>今期买蓝输尽光，双数兔鸡有玄机</td></tr>");
+document.writeln("		<span><font size=\'4\'>361期:<font color=\'#008000\'>【正版波色输尽光】</font><font color=\'#FF0000\'>开牛30</font><font color=\'#008000\'><br>");
+document.writeln("		</font><font color=\'#FF00FF\'>今期买蓝输尽光，<span style='background-color: #FFFF00\'>双数</span>兔鸡有玄机</td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
