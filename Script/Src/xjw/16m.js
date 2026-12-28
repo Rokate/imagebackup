@@ -47,10 +47,23 @@ document.writeln("	<!----开始---->    ");
 document.writeln("<tr>");
 document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
 document.writeln("<p align=\"center\"><font size=\"4\">");
-document.writeln("362期红色记忆【独家16码】开？00准<br>");
+document.writeln("363期红色记忆【独家16码】开？00准<br>");
+document.writeln("</font><font color=\"#FF0000\" size=\"5\">");
+document.writeln("（26.48.42.10.39.07.01.02）<br>");
+document.writeln("（40.31.32.09.36.08.27.37）</font></td>");
+document.writeln("</tr>			");
+document.writeln("<!----结束----> ");
+
+
+
+document.writeln("	<!----开始---->    ");
+document.writeln("<tr>");
+document.writeln("<td height=40 class=\'stylelxz\' align=\"center\">");
+document.writeln("<p align=\"center\"><font size=\"4\">");
+document.writeln("362期红色记忆【独家16码】开马49准<br>");
 document.writeln("</font><font color=\"#FF0000\" size=\"5\">");
 document.writeln("（31.24.14.40.43.22.35.27）<br>");
-document.writeln("（34.25.49.29.18.05.26.36）</font></td>");
+document.writeln("（34.25.<span style='background-color: #FFFF00\'>49</span>.29.18.05.26.36）</font></td>");
 document.writeln("</tr>			");
 document.writeln("<!----结束----> ");
 
