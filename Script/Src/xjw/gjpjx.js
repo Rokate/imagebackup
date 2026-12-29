@@ -26,9 +26,9 @@ document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspaci
 
 document.writeln("<tr><td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("<p align=\'left\'>");
-document.writeln("<span><font size=\'4\'>363期:<font color=\'#008000\'>【精解管家婆一句赢大钱】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
-document.writeln("</font><font color=\'#6600CC\'>精解九肖：猴龙羊马虎狗牛蛇鸡<br></font></font>");
-document.writeln("<font color=\'#FF0000\' size=\'4\'>精解18码：</font><font color=\'#0000FF\' size=\'4\'>11.35.03.15.24.36.13.25.17.29.09.21.30.42.14.26.10.22<br></font>");
+document.writeln("<span><font size=\'4\'>364期:<font color=\'#008000\'>【精解管家婆一句赢大钱】</font><font color=\'#FF0000\'>开？00</font><font color=\'#008000\'><br>");
+document.writeln("</font><font color=\'#6600CC\'>精解九肖：牛鸡兔猪龙狗鼠猴羊<br></font></font>");
+document.writeln("<font color=\'#FF0000\' size=\'4\'>精解18码：</font><font color=\'#0000FF\' size=\'4\'>18.30.22.34.04.16.20.32.15.27.33.45.19.31.11.23.36.48<br></font>");
 document.writeln("</td></tr>");
 
 
@@ -75,6 +75,17 @@ document.writeln("<p align=\'left\'>");
 document.writeln("<span><font size=\'4\'>356期:<font color=\'#008000\'>【精解管家婆一句赢大钱】</font><font color=\'#FF0000\'>开兔40</font><font color=\'#008000\'><br>");
 document.writeln("</font><font color=\'#6600CC\'>精解九肖：马鸡猪龙<span style='background-color: #FFFF00\'>兔</span>虎狗羊猴<br></font></font>");
 document.writeln("<font color=\'#FF0000\' size=\'4\'>精解18码：</font><font color=\'#0000FF\' size=\'4\'>37.13.10.22.20.32.03.15.28.<span style='background-color: #FFFF00\'>40</span>.05.17.09.21.12.24.11.23<br></font>");
+document.writeln("</td></tr>");
+
+
+
+
+
+document.writeln("<tr><td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("<p align=\'left\'>");
+document.writeln("<span><font size=\'4\'>355期:<font color=\'#008000\'>【精解管家婆一句赢大钱】</font><font color=\'#FF0000\'>开牛06</font><font color=\'#008000\'><br>");
+document.writeln("</font><font color=\'#6600CC\'>精解九肖：猴龙羊马虎狗<span style='background-color: #FFFF00\'>牛</span>蛇鸡<br></font></font>");
+document.writeln("<font color=\'#FF0000\' size=\'4\'>精解18码：</font><font color=\'#0000FF\' size=\'4\'>11.35.03.15.24.36.13.25.17.29.09.21.30.42.14.26.10.22<br></font>");
 document.writeln("</td></tr>");
 
 
