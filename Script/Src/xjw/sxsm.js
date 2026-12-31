@@ -18,6 +18,7 @@ document.writeln("");
 
 
 
+
 document.writeln("");
 document.writeln("	");
 document.writeln("");
@@ -26,10 +27,9 @@ document.writeln("		<td class=\'center f11 black l150\'>");
 document.writeln("	");
 document.writeln("		<p align=\'center\'>");
 document.writeln("	");
-document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>364期:<font color=\'#FF00FF\'>《虎兔蛇》</font><font color=\'#008000\'>（29 16 14）</font><font color=\'#0000FF\'>开？00中</font></font></span></td></tr>");
+document.writeln("		<span style=\'vertical-align: middle\'><font size=\'4\'>365期:<font color=\'#FF00FF\'>《狗马羊》</font><font color=\'#008000\'>（21 01 36）</font><font color=\'#0000FF\'>开？00中</font></font></span></td></tr>");
 document.writeln("	");
 document.writeln("	");
-
 
 
 

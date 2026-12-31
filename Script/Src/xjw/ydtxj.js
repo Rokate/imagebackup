@@ -30,6 +30,7 @@ document.writeln("");
 document.writeln("<table border=\'1\' width=\'100%\' cellpadding=\'0\' cellspacing=\'0\' bordercolorlight=\'#FFFFFF\' bordercolordark=\'#FFFFFF\' bgcolor=\'#FFFFFF\'>");
 
 
+
 document.writeln("");
 document.writeln("");
 document.writeln("						<tr>");
@@ -37,16 +38,15 @@ document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
 document.writeln("	");
 document.writeln("		<p align=\'left\'>");
 document.writeln("	");
-document.writeln("		<span><font size=\'4\'><strong>364期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
+document.writeln("		<span><font size=\'4\'><strong>365期:</strong><font color=\'#008000\'><strong>【澳门玄机一点通】</strong></font><font color=\'#FF0000\'><strong>开？00</strong></font><font color=\'#008000\'><strong><br>");
 document.writeln("		</strong>");
-document.writeln("		</font><font color=\'#FF00FF\'><strong>冬叹风霜独满衣，画堂三月初三日</strong></font><strong><br>");
+document.writeln("		</font><font color=\'#FF00FF\'><strong>江南水乡出美女，金发披肩春风面</strong></font><strong><br>");
 document.writeln("		</strong><strong><font color=\'#6600CC\'>");
-document.writeln("		解:风霜东风肖，兔虎龙。画堂画肖，羊猪猴。<br>");
-document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>兔虎龙羊猪猴</span></strong></font></td></tr>");
+document.writeln("		解:美解美肖，兔蛇羊鸡猪。<br>");
+document.writeln("		</font><span class=\'style1\'>综合生肖：</span><span class=\'style2\'>兔蛇羊鸡猪</span></strong></font></td></tr>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
-
 
 
 
