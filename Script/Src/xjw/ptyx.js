@@ -24,7 +24,17 @@ document.writeln("	   		");
 document.writeln("	");
 document.writeln("			    <tr>");
 document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
-document.writeln("		<span><font size=\'4\'>365期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<span><font size=\'4\'>001期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>00</span><br>");
+document.writeln("		<font color=\'#FF00FF\'>【猪大肠——扶不起来】</td>");
+document.writeln("		</tr>");
+document.writeln("		");
+
+
+
+document.writeln("	");
+document.writeln("			    <tr>");
+document.writeln("		<td class=\'center f11 black l150\' align=\'center\'>");
+document.writeln("		<span><font size=\'4\'>365期:【歇后语解平特】开<span style=\'background-color: #FFFF00\'>41</span><br>");
 document.writeln("		<font color=\'#FF00FF\'>【老虎进村—没人敢理】</td>");
 document.writeln("		</tr>");
 document.writeln("		");
