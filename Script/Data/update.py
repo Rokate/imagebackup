@@ -10,7 +10,7 @@ fiveElementsMap = {'j': '金', 'm': '木', 's': '水', 'h': '火', 't': '土'}
 colorMap = {'R': 1, 'G': 3, 'B': 2}
 oddEvenMap = {'o': '单', 'e': '双'}
 sizeMap = {'b': '大', 's': '小'}
-Year = 2026
+Year = 2027
 
 for ltl in LotterytypeList:
     url = f"https://ocs.ai4funs.com/pwtkprd/gr/{Lotterytype[ltl]}/history/{Year}"
